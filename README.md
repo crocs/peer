@@ -2,10 +2,13 @@
 
 Open peer on a website to see which tracking services it contacted. Expand a company to inspect the matching request rule, or allow an endpoint on that site if something breaks. Blocking and link cleanup run in your browser.
 
+**[Install peer for Firefox](https://addons.mozilla.org/firefox/addon/peer-tracker-protection/)**
+
 [![Using peer on Google](assets/peer.gif)](https://github.com/crocs/peer/releases/download/v0.6.0/peer-guide.mp4)
 
-
 ## Install
+
+**Firefox and LibreWolf.** Open [peer on Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/peer-tracker-protection/) in your browser and confirm the installation.
 
 **Windows setup.** Download the [Windows installer](https://github.com/crocs/peer/releases/download/v0.6.0/peer-0.6.0-windows-setup.exe) and choose your browser. Setup unpacks the files in your user folder. On the last screen, copy the path and open the browser. Chrome and Edge ask you to enable **Developer mode** and select **Load unpacked** once. When updating a copy installed from the same folder, click **Reload** on peer.
 
@@ -15,7 +18,7 @@ Open peer on a website to see which tracking services it contacted. Expand a com
 | --- | --- |
 | [Chrome ZIP](https://github.com/crocs/peer/releases/download/v0.6.0/peer-0.6.0-chrome.zip) · 128+ | Extract the archive. Open `chrome://extensions`, enable **Developer mode**, and choose **Load unpacked**. Select the folder containing `manifest.json`. |
 | [Edge ZIP](https://github.com/crocs/peer/releases/download/v0.6.0/peer-0.6.0-edge.zip) · 128+ | Extract the archive and follow the same steps at `edge://extensions`. |
-| [Firefox / LibreWolf ZIP](https://github.com/crocs/peer/releases/download/v0.6.0/peer-0.6.0-firefox.zip) · desktop 140+ | Open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select the ZIP directly. This preview lasts until the browser restarts. Permanent installation requires a Mozilla-signed build. |
+| [Firefox / LibreWolf ZIP](https://github.com/crocs/peer/releases/download/v0.6.0/peer-0.6.0-firefox.zip) · desktop 140+ | Open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select the ZIP directly. This preview lasts until the browser restarts. Use the Mozilla Add-ons link above for a permanent installation. |
 
 Pin peer to the toolbar and reload any sites that were already open.
 
